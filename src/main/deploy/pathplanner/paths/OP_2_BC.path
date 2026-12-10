@@ -96,12 +96,12 @@
     },
     {
       "anchor": {
-        "x": 8.25937109375,
-        "y": 7.488156626506025
+        "x": 8.315572605689065,
+        "y": 2.4788529784537388
       },
       "prevControl": {
-        "x": 8.49345338814226,
-        "y": 7.400375766108927
+        "x": 8.549654900081325,
+        "y": 2.3910721180566408
       },
       "nextControl": null,
       "isLocked": false,
@@ -111,15 +111,15 @@
   "rotationTargets": [
     {
       "waypointRelativePos": 1,
-      "rotationDegrees": 0.0
+      "rotationDegrees": 0
     },
     {
       "waypointRelativePos": 1.6633319805194788,
-      "rotationDegrees": 0.0
+      "rotationDegrees": 0
     },
     {
-      "waypointRelativePos": 3.0,
-      "rotationDegrees": -90.0
+      "waypointRelativePos": 3,
+      "rotationDegrees": -90
     },
     {
       "waypointRelativePos": 4.6311300639659,
@@ -137,14 +137,14 @@
   "constraintZones": [
     {
       "name": "SOTM",
-      "minWaypointRelativePos": 0.0,
+      "minWaypointRelativePos": 0,
       "maxWaypointRelativePos": 1.2174974020190024,
       "constraints": {
         "maxVelocity": 1.25,
         "maxAcceleration": 1.5,
         "maxAngularVelocity": 36.5,
-        "maxAngularAcceleration": 720.0,
-        "nominalVoltage": 12.0,
+        "maxAngularAcceleration": 720,
+        "nominalVoltage": 12,
         "unlimited": false
       }
     },
@@ -155,9 +155,9 @@
       "constraints": {
         "maxVelocity": 1.25,
         "maxAcceleration": 1.5,
-        "maxAngularVelocity": 40.0,
-        "maxAngularAcceleration": 500.0,
-        "nominalVoltage": 12.0,
+        "maxAngularVelocity": 40,
+        "maxAngularAcceleration": 500,
+        "nominalVoltage": 12,
         "unlimited": false
       }
     },
@@ -166,11 +166,11 @@
       "minWaypointRelativePos": 0.7537375415282406,
       "maxWaypointRelativePos": 2.483018663194445,
       "constraints": {
-        "maxVelocity": 5.0,
-        "maxAcceleration": 5.0,
-        "maxAngularVelocity": 540.0,
-        "maxAngularAcceleration": 720.0,
-        "nominalVoltage": 12.0,
+        "maxVelocity": 5,
+        "maxAcceleration": 5,
+        "maxAngularVelocity": 540,
+        "maxAngularAcceleration": 720,
+        "nominalVoltage": 12,
         "unlimited": false
       }
     }
@@ -234,22 +234,22 @@
     }
   ],
   "globalConstraints": {
-    "maxVelocity": 3.0,
-    "maxAcceleration": 3.0,
-    "maxAngularVelocity": 540.0,
-    "maxAngularAcceleration": 720.0,
-    "nominalVoltage": 12.0,
+    "maxVelocity": 3,
+    "maxAcceleration": 3,
+    "maxAngularVelocity": 540,
+    "maxAngularAcceleration": 720,
+    "nominalVoltage": 12,
     "unlimited": false
   },
   "goalEndState": {
-    "velocity": 0.0,
-    "rotation": -90.0
+    "velocity": 0,
+    "rotation": -90
   },
   "reversed": false,
   "folder": null,
   "idealStartingState": {
     "velocity": 0,
-    "rotation": 180.0
+    "rotation": 180
   },
   "useDefaultConstraints": true
 }
