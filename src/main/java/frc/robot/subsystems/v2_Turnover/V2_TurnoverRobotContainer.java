@@ -952,6 +952,7 @@ public class V2_TurnoverRobotContainer implements RobotContainer {
 
   @Override
   public Command getAutonomousCommand() {
-    return autoChooser.get();
+    return V2_TurnoverAutoRightOP.getAutoRoutine(
+            drive, intake, clopper, shooter, getAdjustmentModeSupplier());
   }
 }
